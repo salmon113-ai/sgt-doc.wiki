@@ -1,6 +1,6 @@
 ## SGT DOC 🔗
 **[Wiki Home](Home#wiki-)**
-* [SGT_GATEWAY](Fundamental#fundamental)
+* [SGT_GATEWAY](SGT_GATEWAY#fundamental)
 * [MarkDown](MarkDown#마크다운markdown)
 * [Git](Git#깃git)/[Terminal](Terminal#터미널(Terminal))
     * [Git 기본](Git_basic)
